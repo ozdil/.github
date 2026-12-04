@@ -2,11 +2,13 @@
 
 ## 1. Scope & Supported Repositories
 
-This global security policy governs all open-source repositories maintained by **Ozan Özdil (`@ozdil`)**, including the **Omarchy Linux Security & Application Suite**, **PolyCodex**, **OmaSend (Linux / Android / Web)**, **RustGIS**, **OSINT**, and **DeckOpt**.
+This global security policy governs all active open-source repositories maintained under **[Ozan Özdil (`@ozdil`)](https://github.com/ozdil)**, including **[OmaStudio](https://github.com/ozdil/omarchy-omastudio)**, **[Security Sentinel](https://github.com/ozdil/omarchy-security-sentinel)**, **[OmaBlock](https://github.com/ozdil/omarchy-omablock)**, **[OmaNotes](https://github.com/ozdil/omarchy-omanotes)**, **[QuickNews](https://github.com/ozdil/quicknews)**, **[DeckOpt](https://github.com/ozdil/deckopt)**, and the **Omarchy Linux Desktop Suite**.
+
+> For repositories under the **[TotalDrop (`@totaldrop-app`)](https://github.com/totaldrop-app)** organisation, see [totaldrop-app/.github/SECURITY.md](https://github.com/totaldrop-app/.github/blob/main/SECURITY.md).
 
 | Release Channel | Status | Security Patch SLA |
 | :--- | :--- | :--- |
-| `main` / Latest Tagged Release | Actively Supported | Critical: `< 48h` / High: `< 7d` |
+| `main` / `master` & Latest Tagged Release | Actively Supported | Critical: `< 48h` / High: `< 7d` |
 | Previous Minor Releases | Security Fixes Only | Best-Effort Backport |
 
 ---
